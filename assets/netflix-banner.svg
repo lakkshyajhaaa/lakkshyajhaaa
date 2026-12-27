@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="100%" role="img" aria-label="N SERIES — Lakkshya Jha">
+  <defs>
+    <linearGradient id="hblin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#315b91"/>
+      <stop offset="48%" stop-color="#315b91" stop-opacity="0.88"/>
+      <stop offset="56%" stop-color="#ad4f1e" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#ad4f1e"/>
+    </linearGradient>
+    <radialGradient id="hbra" cx="14%" cy="10%" r="72%">
+      <stop offset="0%" stop-color="#315b91" stop-opacity="0.98"/>
+      <stop offset="52%" stop-color="#315b91" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#315b91" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hbrb" cx="84%" cy="84%" r="72%">
+      <stop offset="0%" stop-color="#ad4f1e" stop-opacity="0.98"/>
+      <stop offset="52%" stop-color="#ad4f1e" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#ad4f1e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hbbot" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b0d12" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0b0d12" stop-opacity="0.56"/>
+    </linearGradient>
+    <linearGradient id="leftDim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b0d12" stop-opacity="0.72"/>
+      <stop offset="56%" stop-color="#0b0d12" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#0b0d12" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="290" rx="12"/></clipPath>
+    <style>.f{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;}</style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="290" fill="#141821"/>
+    <rect width="1200" height="290" fill="url(#hblin)"/>
+    <rect width="1200" height="290" fill="url(#hbra)"/>
+    <rect width="1200" height="290" fill="url(#hbrb)"/>
+    <circle cx="995" cy="160" r="88" fill="none" stroke="#e07b39" stroke-opacity="0.22" stroke-width="1.6"/>
+    <circle cx="995" cy="160" r="64" fill="none" stroke="#e07b39" stroke-opacity="0.30" stroke-width="1.6"/>
+    <circle cx="995" cy="160" r="42" fill="none" stroke="#e07b39" stroke-opacity="0.40" stroke-width="1.8"/>
+    <circle cx="995" cy="160" r="142" fill="none" stroke="#e07b39" stroke-opacity="0.20" stroke-width="2"/>
+    <circle cx="995" cy="160" r="196" fill="none" stroke="#e07b39" stroke-opacity="0.14" stroke-width="2"/>
+    <rect width="1200" height="290" fill="url(#hbbot)"/>
+    <rect width="1200" height="290" fill="url(#leftDim)"/>
+    <text x="1128" y="210" text-anchor="end" class="f" fill="#ffffff" fill-opacity="0.14" font-size="168" font-weight="800" letter-spacing="-6">LJ</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="288.5" rx="11.5" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+
+  <g transform="translate(48,42)">
+      <rect x="0" y="0" width="4.32" height="18" fill="#c81e2b"/>
+      <rect x="8.64" y="0" width="4.32" height="18" fill="#c81e2b"/>
+      <polygon points="0,0 4.32,0 12.96,18 8.64,18" fill="#ef4444"/>
+    </g>
+  <text x="74" y="56" class="f" fill="#ffffff" font-size="13" font-weight="700" letter-spacing="2.4">SERIES</text>
+  <text x="48" y="128" class="f" fill="#ffffff" font-size="68" font-weight="800" letter-spacing="-1">LAKKSHYA JHA</text>
+
+  <g transform="translate(48, 166)" class="f" font-size="13.5" font-weight="600">
+    <rect x="0" y="-15" width="108" height="23" rx="4" fill="rgba(15,23,42,0.56)" stroke="rgba(255,255,255,0.24)"/>
+    <text x="54" y="1" text-anchor="middle" fill="#fde68a" font-size="11.5">6 categories</text>
+    <text x="124" y="1" fill="#ffffff">34 public repos</text>
+    <text x="240" y="1" fill="rgba(255,255,255,0.5)">·</text>
+    <text x="256" y="1" fill="#f1f5f9">2024–2028</text>
+    <rect x="342" y="-14" width="44" height="20" rx="4" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.28)"/>
+    <text x="364" y="1" text-anchor="middle" fill="#ffffff" font-size="11">TIET</text>
+    <text x="402" y="1" fill="#fed7aa">lakkshyajha.me</text>
+  </g>
+
+  <text x="48" y="218" class="f" fill="#ffffff" font-size="15.5" font-weight="500">Uncertainty-aware AI, local-first engineering, real-time ML engines, and</text>
+  <text x="48" y="242" class="f" fill="rgba(255,255,255,0.84)" font-size="15.5">3D full-stack web experiences — every public repository curated by domain.</text>
+</svg>

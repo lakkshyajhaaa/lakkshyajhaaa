@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 206" width="100%" role="img" aria-label="01 TUNNET">
+  <defs>
+    <linearGradient id="tplin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b6998"/>
+      <stop offset="48%" stop-color="#3b6998" stop-opacity="0.88"/>
+      <stop offset="56%" stop-color="#997626" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#997626"/>
+    </linearGradient>
+    <radialGradient id="tpra" cx="14%" cy="10%" r="72%">
+      <stop offset="0%" stop-color="#3b6998" stop-opacity="0.98"/>
+      <stop offset="52%" stop-color="#3b6998" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#3b6998" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tprb" cx="84%" cy="84%" r="72%">
+      <stop offset="0%" stop-color="#997626" stop-opacity="0.98"/>
+      <stop offset="52%" stop-color="#997626" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#997626" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tpbot" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b0c10" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0b0c10" stop-opacity="0.58"/>
+    </linearGradient>
+    <clipPath id="c"><rect x="0" y="0" width="280" height="140" rx="10"/></clipPath>
+    <style>.f{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;}</style>
+  </defs>
+  <rect width="280" height="206" rx="12" fill="#0f1115" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <g clip-path="url(#c)">
+    <rect width="280" height="140" fill="#141821"/>
+    <rect width="280" height="140" fill="url(#tplin)"/>
+    <rect width="280" height="140" fill="url(#tpra)"/>
+    <rect width="280" height="140" fill="url(#tprb)"/>
+    <circle cx="218" cy="86" r="74" fill="#cca03b" fill-opacity="0.22"/>
+        <circle cx="218" cy="86" r="48" fill="#cca03b" fill-opacity="0.42"/>
+    <rect width="280" height="140" fill="url(#tpbot)"/>
+    <text x="266" y="48" text-anchor="end" class="f" font-size="40" font-weight="800" fill="none" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.8">01</text>
+    <text x="16" y="122" class="f" fill="#ffffff" font-size="25" font-weight="800" letter-spacing="0.2">TUNNET</text>
+  </g>
+  <text x="6" y="168" class="f" fill="#e5e7eb" font-size="12.5" font-weight="700">★ 114K · TypeScript</text>
+  <text x="6" y="188" class="f" fill="#9ca3af" font-size="11.5">24D parametric radar...</text>
+</svg>

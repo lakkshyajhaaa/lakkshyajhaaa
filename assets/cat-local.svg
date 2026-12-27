@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 148" width="100%" role="img" aria-label="LOCAL-FIRST — 2 repos">
+  <defs>
+    <linearGradient id="ctlin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2b5ea8"/>
+      <stop offset="48%" stop-color="#2b5ea8" stop-opacity="0.88"/>
+      <stop offset="56%" stop-color="#2a8096" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#2a8096"/>
+    </linearGradient>
+    <radialGradient id="ctra" cx="14%" cy="10%" r="72%">
+      <stop offset="0%" stop-color="#2b5ea8" stop-opacity="0.98"/>
+      <stop offset="52%" stop-color="#2b5ea8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#2b5ea8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ctrb" cx="84%" cy="84%" r="72%">
+      <stop offset="0%" stop-color="#2a8096" stop-opacity="0.98"/>
+      <stop offset="52%" stop-color="#2a8096" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#2a8096" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ctbot" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b0c10" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0b0c10" stop-opacity="0.58"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="380" height="148" rx="12"/></clipPath>
+    <style>.f{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;}</style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="380" height="148" fill="#141821"/>
+    <rect width="380" height="148" fill="url(#ctlin)"/>
+    <rect width="380" height="148" fill="url(#ctra)"/>
+    <rect width="380" height="148" fill="url(#ctrb)"/>
+    <circle cx="326" cy="86" r="88" fill="none" stroke="#44a6ba" stroke-opacity="0.22" stroke-width="1.6"/>
+        <circle cx="326" cy="86" r="64" fill="none" stroke="#44a6ba" stroke-opacity="0.30" stroke-width="1.6"/>
+        <circle cx="326" cy="86" r="42" fill="none" stroke="#44a6ba" stroke-opacity="0.40" stroke-width="1.8"/>
+        <circle cx="326" cy="86" r="22" fill="#44a6ba" fill-opacity="0.18" stroke="#44a6ba" stroke-opacity="0.44" stroke-width="1.4"/>
+    <rect width="380" height="148" fill="url(#ctbot)"/>
+  </g>
+  <rect x="0.6" y="0.6" width="378.8" height="146.8" rx="11.5" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+  <text x="20" y="34" class="f" fill="rgba(255,255,255,0.82)" font-size="11.5" font-weight="600">Category 03</text>
+  <rect x="292" y="18" width="68" height="24" rx="6" fill="rgba(11,13,18,0.52)" stroke="rgba(255,255,255,0.22)"/>
+  <text x="326" y="34" text-anchor="middle" class="f" fill="#ffffff" font-size="11" font-weight="700">2 repos</text>
+  <text x="20" y="88" class="f" fill="#ffffff" font-size="25" font-weight="800" letter-spacing="0.2">LOCAL-FIRST</text>
+  <text x="20" y="116" class="f" fill="rgba(255,255,255,0.84)" font-size="12">ln(e) workspace · TimeTable (ACM TIET)</text>
+</svg>

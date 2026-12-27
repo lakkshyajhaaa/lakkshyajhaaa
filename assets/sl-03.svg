@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 282 198" width="100%" role="img" aria-label="EDGE WARD">
+  <defs>
+    <linearGradient id="mclin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2b5ea8"/>
+      <stop offset="48%" stop-color="#2b5ea8" stop-opacity="0.88"/>
+      <stop offset="56%" stop-color="#2a8096" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#2a8096"/>
+    </linearGradient>
+    <radialGradient id="mcra" cx="14%" cy="10%" r="72%">
+      <stop offset="0%" stop-color="#2b5ea8" stop-opacity="0.98"/>
+      <stop offset="52%" stop-color="#2b5ea8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#2b5ea8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mcrb" cx="84%" cy="84%" r="72%">
+      <stop offset="0%" stop-color="#2a8096" stop-opacity="0.98"/>
+      <stop offset="52%" stop-color="#2a8096" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#2a8096" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mcbot" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b0c10" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0b0c10" stop-opacity="0.58"/>
+    </linearGradient>
+    <clipPath id="c"><rect x="0" y="0" width="282" height="126" rx="10"/></clipPath>
+    <style>.f{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;}</style>
+  </defs>
+  <rect width="282" height="198" rx="12" fill="#0f1115" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <g clip-path="url(#c)">
+    <rect width="282" height="126" fill="#141821"/>
+    <rect width="282" height="126" fill="url(#mclin)"/>
+    <rect width="282" height="126" fill="url(#mcra)"/>
+    <rect width="282" height="126" fill="url(#mcrb)"/>
+    <circle cx="218" cy="76" r="88" fill="none" stroke="#44a6ba" stroke-opacity="0.22" stroke-width="1.6"/>
+        <circle cx="218" cy="76" r="64" fill="none" stroke="#44a6ba" stroke-opacity="0.30" stroke-width="1.6"/>
+        <circle cx="218" cy="76" r="42" fill="none" stroke="#44a6ba" stroke-opacity="0.40" stroke-width="1.8"/>
+        <circle cx="218" cy="76" r="22" fill="#44a6ba" fill-opacity="0.18" stroke="#44a6ba" stroke-opacity="0.44" stroke-width="1.4"/>
+    <rect width="282" height="126" fill="url(#mcbot)"/>
+    
+    <text x="16" y="108" class="f" fill="#ffffff" font-size="24" font-weight="800" letter-spacing="0.2">EDGE WARD</text>
+  </g>
+  <text x="6" y="154" class="f" fill="#e5e7eb" font-size="12.5" font-weight="700">Chapter 03 · Privacy</text>
+  <text x="6" y="176" class="f" fill="#9ca3af" font-size="11.5">No remote biometric broadcast</text>
+</svg>
