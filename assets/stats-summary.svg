@@ -15,10 +15,10 @@
   <text x="572" y="34" text-anchor="end" class="f" fill="#9ca3af" font-size="11.5">Public · Since Jul 2024</text>
 
   <g transform="translate(28, 76)" class="f">
-    <text x="0" y="0" fill="#ffffff" font-size="28" font-weight="800">34</text>
+    <text x="0" y="0" fill="#ffffff" font-size="28" font-weight="800">35</text>
     <text x="0" y="20" fill="#9ca3af" font-size="11.5">Public repos</text>
 
-    <text x="140" y="0" fill="#ffffff" font-size="28" font-weight="800">31</text>
+    <text x="140" y="0" fill="#ffffff" font-size="28" font-weight="800">32</text>
     <text x="140" y="20" fill="#9ca3af" font-size="11.5">Original builds</text>
 
     <text x="280" y="0" fill="#ffffff" font-size="28" font-weight="800">3</text>
@@ -28,7 +28,7 @@
     <text x="420" y="20" fill="#9ca3af" font-size="11.5">Domains curated</text>
   </g>
 
-  <text x="28" y="136" class="f" fill="#cbd5e1" font-size="12" font-weight="600">Primary language across 26 code repos</text>
+  <text x="28" y="136" class="f" fill="#cbd5e1" font-size="12" font-weight="600">Top languages across 26 of 27 code repos</text>
 
   <g clip-path="url(#bar)">
     <rect x="28" y="148" width="209" height="10" fill="#3b82f6"/><rect x="237" y="148" width="167" height="10" fill="#3178c6"/><rect x="404" y="148" width="105" height="10" fill="#e07b39"/><rect x="509" y="148" width="63" height="10" fill="#facc15"/>
